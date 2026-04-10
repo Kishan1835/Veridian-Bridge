@@ -1,7 +1,7 @@
 {
- "name": "pptx-theme-migrator",
+ "name": "veridian-bridge",
  "version": "1.0.0",
- "description": "Migrate PowerPoint content to a new theme template while preserving spatial layout",
+ "description": "Veridian Bridge — migrate PowerPoint decks into a new template via OOXML (theme, layouts, content)",
  "main": "src/index.ts",
  "scripts": {
   "start": "ts-node src/index.ts",

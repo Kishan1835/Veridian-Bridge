@@ -12,9 +12,9 @@ const domParser = new DOMParser();
 const program = new Command();
 
 program
- .name("pptx-theme-migrator")
+ .name("veridian-bridge")
  .description(
-   "Migrate PowerPoint content from a source .pptx to a destination template .pptx, " +
+   "Veridian Bridge — migrate PowerPoint content from a source .pptx to a destination template .pptx, " +
      "preserving spatial layout while adopting the new theme."
  )
  .requiredOption("-s, --source <path>", "Source PowerPoint file (.pptx)")
@@ -48,7 +48,7 @@ async function run(options: {
  const startTime = Date.now();
 
  console.log("╔══════════════════════════════════════════════╗");
- console.log("║     PPTX Theme Migration Tool v1.0.0        ║");
+ console.log("║       Veridian Bridge  v1.0.0                ║");
  console.log("╚══════════════════════════════════════════════╝\n");
 
  // Validate input files exist
